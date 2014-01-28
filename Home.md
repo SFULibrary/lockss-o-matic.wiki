@@ -1,1 +1,1 @@
-Welcome to the lockssomatic wiki!
+[[titledb.xml to AU stanza mapping|titlesdb.xml-AU-stanza-documentation]]
