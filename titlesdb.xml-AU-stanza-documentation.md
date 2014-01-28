@@ -18,6 +18,7 @@
   <property name="journalTitle" value="Simon Fraser University Library Editorial Cartoons Collection"/>
   <property name="title" value="Simon Fraser University Library Editorial Cartoons Collection: Norris, Len (2001) - Testing"/>
   <property name="plugin" value="ca.sfu.lib.plugin.cartoons.SFUCartoonsPlugin"/>
+  <!-- Properties that are container elements in the XML have a au_properties.property_value" of NULL. -->
   <property name="param.1">
     <property name="key" value="base_url"/>
     <property name="value" value="http://edocs.lib.sfu.ca/projects/Cartoons/lockss/"/>
