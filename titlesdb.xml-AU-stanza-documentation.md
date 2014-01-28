@@ -5,7 +5,8 @@
  au_properties.property_value.
 -->
 
-<!-- The outermost property has no value so we will store a NULL in its au_properties.property_value. -->
+<!-- The outermost property has no value so we will store a NULL in its au_properties.property_value.
+  We also use NULL for this property's au_properties.id. -->
 <property name="SFUCartoonsPluginSimonFraserUniversityLibraryEditorialCartoonsCollectionNorrisLen2001">
 
 <!--
