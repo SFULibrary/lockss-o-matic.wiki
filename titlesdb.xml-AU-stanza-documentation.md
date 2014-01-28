@@ -1,11 +1,17 @@
 # Database-to-XML mapping
 ```
-<!-- Created by LOM and stored as aus.name. -->
+<!-- All AU properties are stored in the au_properties table as key => value pairs: the XML attribute
+ "name" is stored in au_properties.property_key and the XML attribute "value" is stored in
+ au_properties.property_value.
+-->
+
+<!-- The outermost property has no value so we will store a NULL in its au_properties.property_value. -->
 <property name="SFUCartoonsPluginSimonFraserUniversityLibraryEditorialCartoonsCollectionNorrisLen2001">
-<!-- All of the remaining properties are stored in the au_properties table as key => value pairs: "name"
- is stored in au_properties.property_key and "value" is stored in au_properties.property_value.
- Top-level properties (i.e., direct children of the element above) have a au_properties.parent_id of
- NULL, and all other properties have the au_properties.id of their direct ancestor as au_properties.parent_id.
+
+<!--
+ Top-level properties (i.e., direct children of the element above) have a au_properties.parent_id equal
+ to the au_properties.id of that property, and all other properties have a au_properties.parent_id equal
+ to the au_properties.id of their direct ancestor.
 -->
   <property name="attributes.publisher" value="Simon Fraser University"/>
   <property name="journalTitle" value="Simon Fraser University Library Editorial Cartoons Collection"/>
