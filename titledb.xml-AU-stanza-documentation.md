@@ -1,4 +1,4 @@
-# Database-to-XML mapping
+## Database-to-XML mapping
 ```
 <!-- All AU properties are stored in the au_properties table as key => value pairs: the XML attribute
  "name" is stored in au_properties.property_key and the XML attribute "value" is stored in
