@@ -1,1 +1,1 @@
-[[titledb.xml to AU stanza database mapping|titlesdb.xml-AU-stanza-documentation]]
+[[titledb.xml to AU stanza database mapping|titledb.xml AU stanza documentation]]
