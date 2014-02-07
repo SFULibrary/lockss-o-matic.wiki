@@ -1,4 +1,4 @@
-## January - April 2014
+## January - March 2014
 
 * Database schema
 * SWORD server
@@ -7,6 +7,6 @@
 * Easy installation
 * Basic PLN monitoring (e.g. for AUs)
 
-## May - August 2014
+## April - June 2014
 
 * Testing, testing, testing
