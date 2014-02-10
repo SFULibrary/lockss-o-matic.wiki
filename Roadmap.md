@@ -2,11 +2,11 @@
 
 * Database schema
 * SWORD server
-* PLN Importer (including file uploads)
 * Basic CRUD for PLNs, content providers, content owners, LOCKSS plugins, etc.
-* Easy installation
+* PLN Importer (including file uploads)
+* LOM installation tool/wizard
 * Basic PLN monitoring (e.g. for AUs)
-* Remove Symfony's AcmeDemoBundle.
+* Remove Symfony's AcmeDemoBundle (DONE)
 
 ## April - June 2014
 
