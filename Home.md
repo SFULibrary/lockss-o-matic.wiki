@@ -1,1 +1,1 @@
-[[titledb.xml to AU stanza database mapping|titledb.xml AU stanza documentation]]
+A list of pages on this wiki is available under the "Pages" tab.
