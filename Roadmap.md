@@ -14,7 +14,7 @@
 * Manual content deposits
 * Basic PLN monitoring (e.g. for AUs)
 
-## April - June 2014
+## May 2014
 
 * LOM installation tool/wizard
 * Field testing
