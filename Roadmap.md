@@ -1,13 +1,20 @@
-## January - March 2014
+## January - February 2014
 
-* Database schema
 * SWORD server
+* SWORD clients
+  * Archivematica client
+  * Test client
+  * OJS/PKP PLN client
+* Database schema, including defining entity relationships in Doctrine.
 * Basic CRUD for PLNs, content providers, content owners, LOCKSS plugins, etc.
+
+## March - April 2014
+
 * PLN Importer (including file uploads)
-* LOM installation tool/wizard
+* Manual content deposits
 * Basic PLN monitoring (e.g. for AUs)
-* Remove Symfony's AcmeDemoBundle (DONE)
 
 ## April - June 2014
 
-* Testing, testing, testing
+* LOM installation tool/wizard
+* Field testing
