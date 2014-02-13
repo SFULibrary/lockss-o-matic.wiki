@@ -17,4 +17,4 @@
 ## May 2014
 
 * LOM installation tool/wizard
-* Field testing
+* Testing
