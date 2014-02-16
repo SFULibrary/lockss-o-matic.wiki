@@ -13,6 +13,7 @@
 * PLN Importer (including file uploads)
 * Manual content deposits
 * Basic PLN monitoring (e.g. for AUs)
+* User management
 
 ## May 2014
 
