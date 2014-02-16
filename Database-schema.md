@@ -1,0 +1,1 @@
+![LOCKSS-O-Matic database schema](https://dl.dropboxusercontent.com/u/1015702/linked_to/lockssomatic_db_schema.png)
