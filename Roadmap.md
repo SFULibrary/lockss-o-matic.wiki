@@ -2,13 +2,13 @@
 
 ## January - February 2014
 
-* ~~Database schema, including defining entity relationships in Doctrine~~ 95%
-* ~~SWORD server~~ 90%
+* ~~Database schema, including defining entity relationships in Doctrine~~ 95% [Diagram](https://github.com/mjordan/lockss-o-matic/wiki/Database-schema)
+* ~~SWORD server~~ 90% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/SWORDBundle/Controller/DefaultController.php)
 * SWORD clients
-  * ~~Test client~~ 100%
+  * ~~Test client~~ 100% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/RESTTesting/sample_sword_client.php)
   * Archivematica client
   * OJS/PKP PLN client
-* ~~PLN monitoring (e.g. for Boxes and AUs)~~ 95%
+* ~~PLN monitoring (e.g. for Boxes and AUs)~~ 95% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/PLNMonitorBundle/DependencyInjection/PlnMonitor.php)
 
 ## March - April 2014
 
