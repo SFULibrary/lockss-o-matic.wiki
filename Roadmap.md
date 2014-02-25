@@ -5,8 +5,8 @@
 * ~~Database schema, including defining entity relationships in Doctrine~~ 95%
 * ~~SWORD server~~ 90%
 * SWORD clients
-  * Archivematica client
   * ~~Test client~~ 100%
+  * Archivematica client
   * OJS/PKP PLN client
 * ~~PLN monitoring (e.g. for Boxes and AUs)~~ 95%
 
