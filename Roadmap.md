@@ -6,7 +6,7 @@
   * Archivematica client
   * Test client
   * OJS/PKP PLN client
-* Basic PLN monitoring (e.g. for AUs)
+* PLN monitoring (e.g. for Boxes and AUs)
 
 ## March - April 2014
 
