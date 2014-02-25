@@ -2,7 +2,7 @@
 
 ## January - February 2014
 
-* ~~Database schema, including defining entity relationships in Doctrine~~ 100%
+* ~~Database schema, including defining entity relationships in Doctrine~~ 95%
 * ~~SWORD server~~ 90%
 * SWORD clients
   * Archivematica client
