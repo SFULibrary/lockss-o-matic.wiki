@@ -16,7 +16,7 @@
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
 * PLN Exporter
 * Basic user interface
-* Reporting, notification emails
+* Reporting, notification emails, simple Web query interface
 * User/role management
 
 ## May 2014
