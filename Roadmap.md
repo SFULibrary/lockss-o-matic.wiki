@@ -16,7 +16,7 @@
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
 * PLN Exporter
 * Basic user interface
-* User management
+* User/role management
 
 ## May 2014
 
