@@ -23,4 +23,4 @@
 * Full user interface, including reporting
 * Manual content deposits
 * LOM installation tool/wizard
-* Testing
+* Deployment testing
