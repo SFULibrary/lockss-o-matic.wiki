@@ -1,6 +1,6 @@
-## January - February 2014
-
 ~~Strikethrough~~ indicates item is substantially done.
+
+## January - February 2014
 
 * ~~Database schema, including defining entity relationships in Doctrine~~ 100%
 * ~~SWORD server~~ 90%
