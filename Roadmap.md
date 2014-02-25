@@ -12,11 +12,12 @@
 
 * Basic CRUD for PLNs, content providers, content owners, LOCKSS plugins, etc.
 * PLN Importer (including file uploads)
-* User interface
+* Basic user interface
 * User management
 
 ## May 2014
 
+* Full user interface, including reporting
 * Manual content deposits
 * LOM installation tool/wizard
 * Testing
