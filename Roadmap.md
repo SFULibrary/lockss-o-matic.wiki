@@ -12,6 +12,7 @@
 
 * Basic CRUD for PLNs, content providers, content owners, LOCKSS plugins, etc.
 * PLN Importer (including file uploads)
+* User interface
 * User management
 
 ## May 2014
