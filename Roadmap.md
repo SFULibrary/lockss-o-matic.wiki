@@ -1,12 +1,14 @@
 ## January - February 2014
 
-* Database schema, including defining entity relationships in Doctrine.
-* SWORD server
+~~Strikethrough~~ indicates item is substantially done.
+
+* ~~Database schema, including defining entity relationships in Doctrine~~ 100%
+* ~~SWORD server~~ 90%
 * SWORD clients
   * Archivematica client
-  * Test client
+  * ~~Test client~~ 100%
   * OJS/PKP PLN client
-* PLN monitoring (e.g. for Boxes and AUs)
+* ~~PLN monitoring (e.g. for Boxes and AUs)~~ 95%
 
 ## March - April 2014
 
