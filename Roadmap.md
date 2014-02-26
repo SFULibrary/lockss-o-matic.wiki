@@ -16,12 +16,12 @@
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
 * PLN Exporter
 * Basic user interface
-* Reporting, notification emails, simple Web query interface
+* Manual content deposits
 * User/role management
 
 ## May 2014
 
-* Full user interface, including reporting
-* Manual content deposits
+* Full user interface
+* Reporting tools, notification emails
 * LOM installation tool/wizard
 * Deployment testing
