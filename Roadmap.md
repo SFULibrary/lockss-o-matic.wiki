@@ -22,6 +22,7 @@
 ## May 2014
 
 * Full user interface
+* Event logging
 * Reporting tools, notification emails
 * LOM installation tool/wizard
 * Deployment testing
