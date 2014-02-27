@@ -9,6 +9,7 @@
   * Archivematica client
   * OJS/PKP PLN client
 * ~~PLN monitoring (e.g. for Boxes and AUs)~~ 95% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/PLNMonitorBundle/DependencyInjection/PlnMonitor.php)
+* Event logging
 
 ## March - April 2014
 
@@ -22,7 +23,6 @@
 ## May 2014
 
 * Full user interface
-* Event logging
 * Reporting tools, notification emails
 * LOM installation tool/wizard
 * Deployment testing
