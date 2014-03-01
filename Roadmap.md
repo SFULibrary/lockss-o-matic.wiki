@@ -1,4 +1,4 @@
-~~Strikethrough~~ indicates item is substantially done.
+~~Strikethrough~~ indicates item is substantially done. Percentages indicate rough proportion of completed work that is publicly available.
 
 ## January - February 2014
 
