@@ -1,4 +1,4 @@
-Two types of logging, 1) using the PLN Monitor and 2) using the Event Log.
+LOCKSS-O-Matic implements two types of logging, 1) the PLN Monitor and 2) the Event Log.
 
 ## PLN Monitor
 
