@@ -17,7 +17,7 @@
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
 * PLN Exporter
 * Basic user interface
-* Manual content deposits 20%
+* Manual content deposits 20% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/CoreBundle/Controller/DefaultController.php)
 * User/role management
 
 ## May 2014
