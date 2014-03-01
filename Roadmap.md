@@ -17,7 +17,7 @@
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
 * PLN Exporter
 * Basic user interface
-* Manual content deposits
+* Manual content deposits 20%
 * User/role management
 
 ## May 2014
