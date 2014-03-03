@@ -64,3 +64,22 @@
   </entry>
 </map>
 ```
+An AU config stanza using this plugin would look like:
+
+```xml
+<property name="LOMContentProvider23AU462">
+   <property name="attributes.publisher" value="Acme University Library" />
+   <property name="journalTitle" value="Acme University Library Archivematica Content Provider" />
+   <property name="title" value="Acme University Library Archivematica Content Provider, AU 462" />
+   <property name="plugin" value="info.lockssomatic.GenericCompressedArchivePlugin" />
+   <property name="param.1">
+    <property name="key" value="base_url" />
+    <property name="value" value="http://archivematica-storage.acme.ca/storage/" />
+   </property>
+   <property name="param.2">
+    <property name="key" value="au_manifest" />
+    <property name="value" value="http://lockssomatic.example.ca/plnconfigs/pln1/manifests/au_462.htm" />
+   </property>
+ </property>
+```
+The manifest at ```http://lockssomatic.example.ca/plnconfigs/pln1/manifests/au_462.htm``` would list the fully qualifed URLs to all of the zip files in the AU.
