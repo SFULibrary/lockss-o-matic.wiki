@@ -6,13 +6,12 @@
 * ~~SWORD server~~ 90% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/SWORDBundle/Controller/DefaultController.php)
 * SWORD clients
   * ~~Test client~~ 100% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/RESTTesting/sample_sword_client.php)
-  * Archivematica client
-  * OJS/PKP PLN client
 * ~~PLN monitoring (e.g. for Boxes and AUs)~~ 95% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/PLNMonitorBundle/DependencyInjection/PlnMonitor.php)
 * ~~Event logging~~ 90% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/CoreBundle/DependencyInjection/LomLogger.php)
 
 ## March - April 2014
 
+* Archivematica, OJS/PKP PLN, Islandora SWORD clients
 * Generic LOCKSS plugin for .zip, .7z, .tgz files
 * Basic create/update/delete interfaces for PLNs, content providers, content owners, LOCKSS plugins, etc.
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
