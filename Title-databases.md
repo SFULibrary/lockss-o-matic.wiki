@@ -1,5 +1,5 @@
 # Overview
-LOCKSS-O-Matic generates a PLN's title database files and writes them to a location on its own filesystem where the LOCKSS boxes can access them.
+LOCKSS-O-Matic generates a PLN's title database files and writes them to a [location on its own filesystem](https://github.com/mjordan/lockss-o-matic/wiki/PLN-config-files) where the LOCKSS boxes can access them.
 
 # Title sets
 
