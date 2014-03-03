@@ -3,7 +3,7 @@ LOCKSS-O-Matic generates a PLN's title database files and writes them to a locat
 
 # Title sets
 
-```
+```xml
 <lockss-config>
 
  <property name="org.lockss.titleSet">
@@ -20,7 +20,7 @@ LOCKSS-O-Matic generates a PLN's title database files and writes them to a locat
 ```
 
 ## AU configuration stanzas
-```
+```xml
 <!-- All AU properties are stored in the au_properties table as key => value pairs: the XML attribute
  "name" is stored in au_properties.property_key and the XML attribute "value" is stored in
  au_properties.property_value.
