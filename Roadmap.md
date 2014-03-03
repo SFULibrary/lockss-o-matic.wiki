@@ -13,6 +13,7 @@
 
 ## March - April 2014
 
+* Generic LOCKSS plugin for .zip, .7z, .tgz files
 * Basic CRUD for PLNs, content providers, content owners, LOCKSS plugins, etc.
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
 * PLN Exporter
