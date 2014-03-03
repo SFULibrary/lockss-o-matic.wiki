@@ -16,7 +16,7 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
       <org.lockss.daemon.ConfigParamDescr>
         <key>base_url</key>
         <displayName>Base URL</displayName>
-        <description>The fully qualified path to where the files to harvest are sitting.</description>
+        <description>The fullly qualified path to where the files to harvest are sitting.</description>
         <type>3</type>
         <size>100</size>
         <definitional>true</definitional>
@@ -64,12 +64,12 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
   <entry>
     <string>au_crawlrules</string>
     <list>
-      <string>1,&quot;%s.*(\.zip|\.7z|\.tgz)&quot;, base_url</string>
-      <string>1,&quot;^%s&quot;, base_url</string>
+      <string>1,&quot;%s&quot;, base_url</string>
+      <string>1,&quot;https?://%s/.*\.(zip|7z|tgz)&quot;, base_url</string>
+      <string>4,&quot;^https?://%s&quot;, base_url</string>
     </list>
   </entry>
-</map>
-```
+</map>```
 An AU config stanza using this plugin would look like:
 
 ```xml
