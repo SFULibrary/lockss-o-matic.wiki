@@ -19,8 +19,17 @@ LOCKSS-O-Matic writes out the configuration files used by a Private LOCKSS Netwo
 						titledb_2.xml
 						titledb_3.xml
 					/content_provider3
-				/content_owner2
-				/content_owner3
+			/manifests
+				/content_provider1
+				/content_provider2
+					au_1.html
+					au_2.html
+					au_3.html
+					au_4.html
+					au_5.html
+				/content_provider3
+			/content_owner2
+			/content_owner3
 		/pln3
 ```
 
