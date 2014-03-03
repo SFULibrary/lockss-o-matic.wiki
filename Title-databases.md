@@ -1,6 +1,7 @@
 # Overview
+LOCKSS-O-Matic generates a PLN's title database files and writes them to a location on its own filesystem where the LOCKSS boxes can access them.
 
-# Sample entry
+# Title sets
 
 ```
 <lockss-config>
@@ -18,7 +19,7 @@
  <property name="org.lockss.title">
 ```
 
-## Database-to-XML mapping
+## AU configuration stanzas
 ```
 <!-- All AU properties are stored in the au_properties table as key => value pairs: the XML attribute
  "name" is stored in au_properties.property_key and the XML attribute "value" is stored in
