@@ -1,4 +1,7 @@
 # Overview
+
+LOCKSS-O-Matic includes a LOCKSS plugin that harvests compressed archive files (specifically, .zip. .7z., and .tgz archives) that are accessible from content providers. It defines two properties that are generated automatically by LOCKSS-O-Matic, "base_url" and "au_manifest" and added to the AU configuration stanza along with the other AU-specific properties.
+
 # Plugin XML
 
 ```xml
@@ -9,7 +12,7 @@
       <org.lockss.daemon.ConfigParamDescr>
         <key>base_url</key>
         <displayName>Base URL</displayName>
-        <description>The fullly qualified path to where the files to harvest are sitting.</description>
+        <description>The fully qualified path to where the files to harvest are sitting.</description>
         <type>3</type>
         <size>100</size>
         <definitional>true</definitional>
@@ -81,4 +84,4 @@ An AU config stanza using this plugin would look like:
    </property>
  </property>
 ```
-The manifest at ```http://lockssomatic.example.ca/plnconfigs/pln1/manifests/au_462.htm``` would list the fully qualifed URLs to all of the zip files in the AU.
+The manifest at ```http://lockssomatic.example.ca/plnconfigs/pln1/manifests/au_462.htm``` lists the fully qualifed URLs to all of the zip files in the AU.
