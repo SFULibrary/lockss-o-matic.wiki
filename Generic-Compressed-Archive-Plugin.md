@@ -59,7 +59,6 @@
     <list>
       <string>1,&quot;%s.*(\.zip|\.7z|\.tgz)&quot;, base_url</string>
       <string>1,&quot;^%s&quot;, base_url</string>
-      <string>1,&quot;%s&quot;, au_manifest</string>
     </list>
   </entry>
 </map>
