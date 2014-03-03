@@ -2,6 +2,10 @@
 
 LOCKSS-O-Matic includes a LOCKSS plugin that harvests compressed archive files (specifically, .zip. .7z., and .tgz archives) that are accessible from content providers. It defines two properties that are generated automatically by LOCKSS-O-Matic, "base_url" and "au_manifest" and added to the AU configuration stanza along with the other AU-specific properties.
 
+The list of URL patterns that this plugin harvests is intentionally small. LOCKSS-O-Matic assumes that most content that will be produced by content providers will be serialized into compressed archives in these formats.
+
+LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest pages to be served by the LOCKSS-O-Matic application. LOCKSS-O-Matic provides the Generic Compressed Archive Plugin as way to allow content providers that can expose ZIP, 7-Zip, and Compressed Tar Archives to be harvested without writing custom plugins.
+
 # Plugin XML
 
 ```xml
