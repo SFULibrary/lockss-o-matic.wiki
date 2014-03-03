@@ -2,32 +2,29 @@
 LOCKSS-O-Matic generates a PLN's title database files and writes them to a [location on its own filesystem](https://github.com/mjordan/lockss-o-matic/wiki/PLN-config-files) where the LOCKSS boxes can access them.
 
 # Title sets
-
+The titleSet XML is added to the top of each title database file.
 ```xml
 <lockss-config>
 
  <property name="org.lockss.titleSet">
-
   <property name="Simon Fraser University">
    <property name="name" value="All Simon Fraser University AUs" />
    <property name="class" value="xpath" />
    <property name="xpath" value="[attributes/publisher='Simon Fraser University']" />
   </property>
-
  </property>
-
- <property name="org.lockss.title">
 ```
 
 ## AU configuration stanzas
-```xml
-<!-- All AU properties are stored in the au_properties table as key => value pairs: the XML attribute
- "name" is stored in au_properties.property_key and the XML attribute "value" is stored in
- au_properties.property_value.
--->
+All AU properties are stored in the [au_properties table](https://github.com/mjordan/lockss-o-matic/wiki/Database-schema) as key => value pairs: the XML attribute "name" is stored in au_properties.property_key and the XML attribute "value" is stored in au_properties.property_value.
 
-<!-- The outermost property has no value so we will store a NULL in its au_properties.property_value.
-  We also use NULL for this property's au_properties.id. -->
+```xml
+<property name="org.lockss.title">
+
+<!--
+The outermost property of an AU stanza has no value so we will store a NULL in its
+au_properties.property_value. We also use NULL for this property's au_properties.id.
+-->
 <property name="SFUCartoonsPluginSimonFraserUniversityLibraryEditorialCartoonsCollectionNorrisLen2001">
 
 <!--
@@ -54,4 +51,11 @@ LOCKSS-O-Matic generates a PLN's title database files and writes them to a [loca
     <property name="value" value="1"/>
   </property>
 </property>
+
+<!-- Other stanzas go here, one stanza per Archival Unit. -->
+```
+```xml
+  </property>
+</lockss-config>
+
 ```
