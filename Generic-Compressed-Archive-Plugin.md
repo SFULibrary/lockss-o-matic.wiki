@@ -72,7 +72,7 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
 </map>
 ```
 
-An AU config stanza using this plugin would look like:
+An AU configuration stanza using this plugin would look like:
 
 ```xml
 <property name="LOMContentProvider23AU462">
