@@ -69,7 +69,9 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
       <string>4,&quot;^https?://%s&quot;, base_url</string>
     </list>
   </entry>
-</map>```
+</map>
+```
+
 An AU config stanza using this plugin would look like:
 
 ```xml
