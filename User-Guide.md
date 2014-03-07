@@ -1,6 +1,8 @@
 # Overview
 Note: this guide is just being written. Everything is guaranteed to change.
 
+![LOCKSS-O-Matic overview](https://dl.dropboxusercontent.com/u/1015702/linked_to/LOMTopology.png)
+
 ## LOCKSS-O-Matic's relationship to LOCKSS
 
 ## Types of content that are well suited (and not so well suited) to LOCKSS-O-Matic
