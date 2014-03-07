@@ -1,5 +1,3 @@
-# Under heavy development
-
 # Overview
 
 # Installation
