@@ -16,6 +16,8 @@ Link out to separate document
 
 ## Create content owners
 
+Organizations, comprised of individual users.
+
 ## Create content providers
 
 ### Applications
