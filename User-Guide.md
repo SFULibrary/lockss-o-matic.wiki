@@ -15,7 +15,7 @@ Each Private LOCKSS Network retrieves it configuration information, plugins, and
 
 ![LOCKSS-O-Matic overview](https://dl.dropboxusercontent.com/u/1015702/linked_to/LOMTopology.png)
 
-## Types of content that are well suited (and not so well suited) to LOCKSS-O-Matic
+## Types of content LOCKSS-O-Matic can manage
 
 LOCKSS-O-Matic doesn't manage content itself -- it manages the configuration files that a PLN uses to harvest content. All LOCKSS-O-Matic needs to add content to a PLN is a list of URLs to the content. In effect, the URLs that a content provider deposits into LOCKSS-O-Matic or that a person uploads in a CSV file will end up as the links in a LOCKSS manifest file. Once that happens, boxes in the PLN harvest it according to the rules defined in the LOCKSS plugin associated with that manifest as they would normally do.
 
