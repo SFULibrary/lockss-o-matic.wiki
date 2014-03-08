@@ -1,5 +1,7 @@
+# Please note
+This guide is just being written. Everything is guaranteed to change.
+
 # Overview
-Note: this guide is just being written. Everything is guaranteed to change.
 
 LOCKSS-O-Matic is an application that automates (to the extent possible) populating a Private LOCKSS Network (PLN) with content. It does this by providing 1) a set of web-based tools for PLN administrators and 2) an API for other applications to identify content for preservation.
 
