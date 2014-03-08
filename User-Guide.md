@@ -24,7 +24,8 @@ LOCKSS-O-Matic doesn't manage content itself -- it manages the configuration fil
 There is one special type of content that LOCKSS-O-Matic treats specially: content that is packaged into compressed archive files such as ZIP, 7-Zip, and Compressed Tar. Ultimately, links to these files end up on normal LOCKSS manifest pages and are harvested into the PLN just like any other content. The 'special' treatment this type of content receives is nothing more than a set of tools that allows content providers to add the compressed archive files to the PLN.
 
 # Installation
-Link out to separate document
+
+Instructions for installing LOCKSS-O-Matic are available [here](https://github.com/mjordan/lockss-o-matic/blob/master/INSTALL.md).
 
 # Configuration
 
