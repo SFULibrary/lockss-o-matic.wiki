@@ -15,7 +15,7 @@ Each Private LOCKSS Network retrieves it configuration information, plugins, and
 
 LOCKSS-O-Matic doesn't manage content itself -- it manages the configuration files that a PLN uses to harvest content. All LOCKSS-O-Matic needs to add content to a PLN is a list of URLs to the content. In effect, the URLs that a content provider deposits into LOCKSS-O-Matic or that a person uploads in a CSV file will end up as the links in a LOCKSS manifest file. Once that happens, boxes in the PLN harvest it according to the rules defined in the LOCKSS plugin associated with that manifest as they would normally do.
 
-There is one special type of content that LOCKSS-O-Matic treats specially: content that is packaged into compressed archive files such as ZIP, 7-Zip, and Compressed Tar. Ultimately, links to these files end up on normal LOCKSS manifest files and they are harvested into the PLN just like any other content. The 'special' treatment this type of content receives is nothing more than a set of tools that allows the compressed archive files can be added to the PLN.
+There is one special type of content that LOCKSS-O-Matic treats specially: content that is packaged into compressed archive files such as ZIP, 7-Zip, and Compressed Tar. Ultimately, links to these files end up on normal LOCKSS manifest pages and are harvested into the PLN just like any other content. The 'special' treatment this type of content receives is nothing more than a set of tools that allows content providers to add the compressed archive files to the PLN.
 
 # Installation
 Link out to separate document
