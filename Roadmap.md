@@ -12,7 +12,7 @@
 ## March - April 2014
 
 * Archivematica, OJS/PKP PLN SWORD clients
-* Islandora client module 5% [Code](https://github.com/mjordan/islandora_lockssomatic)
+* Islandora client module 100% [Code](https://github.com/mjordan/islandora_lockssomatic)
 * Generic LOCKSS plugin for .zip, .7z, .tgz files 75% [Code](https://github.com/mjordan/lockss-o-matic/wiki/Generic-Compressed-Archive-Plugin)
 * Basic create/update/delete interfaces for PLNs, content providers, content owners, LOCKSS plugins, etc.
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
