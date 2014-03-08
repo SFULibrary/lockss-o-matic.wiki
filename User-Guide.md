@@ -5,6 +5,8 @@ Note: this guide is just being written. Everything is guaranteed to change.
 
 ## LOCKSS-O-Matic's relationship to LOCKSS
 
+Each Private LOCKSS Network retrieves it configuration information, plugins, and Archival Unit definitions from a 'configuration server'. LOCSS-O-Matic acts as the configuration server for one or more PLNs. 
+
 ## Types of content that are well suited (and not so well suited) to LOCKSS-O-Matic
 
 # Installation
