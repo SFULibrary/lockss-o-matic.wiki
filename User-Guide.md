@@ -46,4 +46,20 @@ Organizations, comprised of individual users.
 # Getting content out of PLNs
 
 # User management
+Three roles: admins, depositors, and monitors.
+
+Admins
+* Add content owners
+* Add users
+* Add PLNs
+* Add content providers
+* Add deposits
+* Access monitoring information, reports
+
+Depositors
+* Add deposits
+* Access monitoring information, reports
+
+Monitors
+* Access monitoring information, reports
 
