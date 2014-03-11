@@ -16,7 +16,7 @@
 * Manual content deposits 20% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/CoreBundle/Controller/DefaultController.php)
 * ~~Islandora client module~~ 100% [Code](https://github.com/mjordan/islandora_lockssomatic)
 * Generic LOCKSS plugin for .zip, .7z, .tgz files 75% [Code](https://github.com/mjordan/lockss-o-matic/wiki/Generic-Compressed-Archive-Plugin)
-* Basic create/update/delete interfaces for PLNs, content providers, content owners, LOCKSS plugins, etc.
+* Basic create/update/delete interfaces for PLNs, content providers, content owners, etc.
 * PLN Importer (including PLN configuration file and LOCKSS plugin uploads)
 * PLN Exporter
 * Basic user interface
