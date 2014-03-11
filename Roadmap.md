@@ -11,7 +11,8 @@
 
 ## March - April 2014
 
-* Archivematica, OJS/PKP PLN SWORD clients
+* Archivematica SWORD client
+* OJS/PKP OJS plugin, staging server, and SWORD client 30% [Code](https://github.com/mjordan/pkppln)
 * Manual content deposits 20% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/CoreBundle/Controller/DefaultController.php)
 * ~~Islandora client module~~ 100% [Code](https://github.com/mjordan/islandora_lockssomatic)
 * Generic LOCKSS plugin for .zip, .7z, .tgz files 75% [Code](https://github.com/mjordan/lockss-o-matic/wiki/Generic-Compressed-Archive-Plugin)
