@@ -19,9 +19,27 @@ The key difference between a conventional PLN and one that is managed by LOCKSS-
 
 ## Types of content LOCKSS-O-Matic can manage
 
-LOCKSS-O-Matic doesn't manage content itself -- it manages the configuration files that a PLN uses to harvest content. All LOCKSS-O-Matic needs to add content to a PLN is a list of URLs to the content. In effect, the URLs that a content provider deposits into LOCKSS-O-Matic or that a person uploads in a CSV file will end up as the links in a LOCKSS manifest file. Once that happens, boxes in the PLN harvest it according to the rules defined in the LOCKSS plugin associated with that manifest as they would normally do.
+LOCKSS-O-Matic doesn't manage the content preserved in a PLN -- it manages the configuration files that a PLN uses to harvest content. The types of content that this 'management' will work for are:
+
+* From 'content providers'
+* Manually deposited content
+* Content preserved in 'external' PLNs
+
+### Deposits from content providers
+
+Content produced by external applications (in LOCKSS-O-Matic jargon, 'content providers'). These application need to communicate with LOCKSS-O-Matic via the SWORD protocol to tell it about the content they want to preserve in one or more PLNs.
+
+All LOCKSS-O-Matic needs to add content to a PLN is a list of URLs to the content. In effect, the URLs that a content provider deposits into LOCKSS-O-Matic or that a person uploads in a CSV file will end up as the links in a LOCKSS manifest file. Once that happens, boxes in the PLN harvest it according to the rules defined in the LOCKSS plugin associated with that manifest as they would normally do.
 
 There is one special type of content that LOCKSS-O-Matic treats specially: content that is packaged into compressed archive files such as ZIP, 7-Zip, and Compressed Tar. Ultimately, links to these files end up on normal LOCKSS manifest pages and are harvested into the PLN just like any other content. The 'special' treatment this type of content receives is nothing more than a set of tools that allows content providers to add the compressed archive files to the PLN.
+
+### Manually deposited content
+
+Content prepared for harvesting by a PLN outside of LOCKSS-O-Matic but registered with LOCKSS-O-Matic manually. Currently, this is done by uploading a delimited file containing the contents' URLs or by providing the URL of a LOCKSS manifest.
+
+### Content preserved in external PLNs
+
+Content that is maintained outside of LOCKSS-O-Matic. URLs to this content are not registered with LOCKSS-O-matic; instead, the title database files from a PLN are uploaded, and the boxes on the PLN are registered with LOCKSS-O-Matic. For this type of content, LOCKSS-O-Matic only provides monitoring services for the PLN's boxes and AUs.
 
 # Installation
 
