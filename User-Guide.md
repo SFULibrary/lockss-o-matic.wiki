@@ -29,13 +29,13 @@ LOCKSS-O-Matic doesn't manage the content preserved in a PLN -- it manages the c
 
 Content produced by external applications (in LOCKSS-O-Matic jargon, 'content providers'). These application need to communicate with LOCKSS-O-Matic via the SWORD protocol to tell it about the content they want to preserve in one or more PLNs.
 
-All LOCKSS-O-Matic needs to add content to a PLN is a list of URLs to the content. In effect, the URLs that a content provider deposits into LOCKSS-O-Matic or that a person uploads in a CSV file will end up as the links in a LOCKSS manifest file. Once that happens, boxes in the PLN harvest it according to the rules defined in the LOCKSS plugin associated with that manifest as they would normally do.
+All LOCKSS-O-Matic needs to add content to a PLN is a list of URLs to the content. In effect, the URLs that a content provider deposits into LOCKSS-O-Matic will end up as the links in a LOCKSS manifest file. Once that happens, boxes in the PLN harvest it according to the rules defined in the LOCKSS plugin associated with that manifest as they would normally do.
 
 There is one special type of content that LOCKSS-O-Matic treats specially: content that is packaged into compressed archive files such as ZIP, 7-Zip, and Compressed Tar. Ultimately, links to these files end up on normal LOCKSS manifest pages and are harvested into the PLN just like any other content. The 'special' treatment this type of content receives is nothing more than a set of tools that allows content providers to add the compressed archive files to the PLN.
 
 ### Manually deposited content
 
-Content prepared for harvesting by a PLN outside of LOCKSS-O-Matic but registered with LOCKSS-O-Matic manually. Currently, this is done by uploading a delimited file containing the contents' URLs or by providing the URL of a LOCKSS manifest.
+Content prepared for harvesting by a PLN outside of LOCKSS-O-Matic but registered with LOCKSS-O-Matic manually. Currently, this is done by uploading a delimited file containing the contents' URLs or by providing the URL of a LOCKSS manifest. URLs deposited in this way also end up on ordinary LOCKSS manifest pages that a PLN uses to harvest content from.
 
 ### Content preserved in external PLNs
 
