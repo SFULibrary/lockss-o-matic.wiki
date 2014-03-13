@@ -85,6 +85,24 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
 
 ```
 
+# Manifest page
+
+```
+<html>
+<title>Simon Fraser University Library Test Manifest Page</title>
+<body>
+<h1>Simon Fraser University Library Test Manifest Page</h1>
+<ul>
+<li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.7z">7z</a></li>
+<li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.tgz">tgz</a></li>
+<li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.zip">zip</a></li>
+</ul>
+<img src="http://www.lockss.org/images/LOCKSS-small.gif" height="108" width="108">
+LOCKSS system has permission to collect, preserve, and serve this Archival Unit
+</html>
+```
+
+
 An AU configuration stanza using this plugin would look like:
 
 ```xml
