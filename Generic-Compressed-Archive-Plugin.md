@@ -82,12 +82,23 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
     </list>
   </entry>
 </map>
+```
 
+# Permission statement
+
+```html
+<html>
+<title>edocs.lib.sfu.ca LOCKSS Permission statement</title>
+<body>
+<img src="http://www.lockss.org/images/LOCKSS-small.gif" height="108" width="108">
+LOCKSS system has permission to collect, preserve, and serve this Archival Unit
+</body>
+</html>
 ```
 
 # Manifest page
 
-```
+```html
 <html>
 <title>Simon Fraser University Library Test Manifest Page</title>
 <body>
