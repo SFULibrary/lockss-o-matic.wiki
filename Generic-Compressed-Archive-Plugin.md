@@ -90,7 +90,7 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
 <html>
 <title>edocs.lib.sfu.ca LOCKSS Permission statement</title>
 <body>
-<img src="http://www.lockss.org/images/LOCKSS-small.gif" height="108" width="108">
+  <img src="http://www.lockss.org/images/LOCKSS-small.gif" height="108" width="108">
 LOCKSS system has permission to collect, preserve, and serve this Archival Unit
 </body>
 </html>
@@ -100,19 +100,18 @@ LOCKSS system has permission to collect, preserve, and serve this Archival Unit
 
 ```html
 <html>
-<title>Simon Fraser University Library Test Manifest Page</title>
-<body>
-<h1>Simon Fraser University Library Test Manifest Page</h1>
-<ul>
-<li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.7z">7z</a></li>
-<li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.tgz">tgz</a></li>
-<li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.zip">zip</a></li>
-</ul>
-<img src="http://www.lockss.org/images/LOCKSS-small.gif" height="108" width="108">
+  <title>Simon Fraser University Library Test Manifest Page</title>
+  <body>
+  <h1>Simon Fraser University Library Test Manifest Page</h1>
+  <ul>
+    <li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.7z">7z</a></li>
+    <li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.tgz">tgz</a></li>
+    <li><a href="http://edocs.lib.sfu.ca/lockssplugintests4/test.zip">zip</a></li>
+  </ul>
+  <img src="http://www.lockss.org/images/LOCKSS-small.gif" height="108" width="108">
 LOCKSS system has permission to collect, preserve, and serve this Archival Unit
 </html>
 ```
-
 
 An AU configuration stanza using this plugin would look like:
 
@@ -121,14 +120,14 @@ An AU configuration stanza using this plugin would look like:
    <property name="attributes.publisher" value="Acme University Library" />
    <property name="journalTitle" value="Acme University Library Archivematica Content Provider" />
    <property name="title" value="Acme University Library Archivematica Content Provider, AU 462" />
-   <property name="plugin" value="info.lockssomatic.GenericCompressedArchivePlugin" />
+   <property name="plugin" value="info.lockssomatic.plugin.GenericCompressedArchivePlugin" />
    <property name="param.1">
     <property name="key" value="base_url" />
-    <property name="value" value="http://archivematica-storage.acme.ca/storage/" />
+    <property name="value" value="http://edocs.lib.sfu.ca/lockssplugintests4/" />
    </property>
    <property name="param.2">
     <property name="key" value="au_manifest" />
-    <property name="value" value="http://lockssomatic.example.ca/plnconfigs/pln1/manifests/au_462.htm" />
+    <property name="value" value="http://lib-general.lib.sfu.ca/lockssomatic_tests/manifest4.htm" />
    </property>
  </property>
 ```
