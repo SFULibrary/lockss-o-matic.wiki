@@ -1,10 +1,10 @@
 # Overview
 
-LOCKSS-O-Matic includes a LOCKSS plugin that harvests compressed archive files (specifically, .zip. .7z., and .tgz archives) that are accessible from content providers. It defines two properties that are generated automatically by LOCKSS-O-Matic, "base_url" and "au_manifest" and added to the AU configuration stanza along with the other AU-specific properties.
+LOCKSS-O-Matic includes a LOCKSS plugin that harvests compressed archive files (specifically, .zip. .7z., and .tgz archives) that are accessible from content providers. It defines three properties that are generated automatically by LOCKSS-O-Matic, "base_url", "manifest_url", and "permission_url", and added to the AU configuration stanza along with the other AU-specific properties.
 
 The list of URL patterns that this plugin harvests is intentionally small. LOCKSS-O-Matic assumes that most content that will be produced by content providers will be serialized into compressed archives in these formats.
 
-LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest pages to be served by the LOCKSS-O-Matic application. LOCKSS-O-Matic provides the Generic Compressed Archive Plugin as way to allow content providers that can expose ZIP, 7-Zip, and Compressed Tar Archives to be harvested without writing custom plugins.
+LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest pages to be served by the LOCKSS-O-Matic application. LOCKSS-O-Matic provides the Generic Compressed Archive Plugin as a way to allow content providers that can expose ZIP, 7-Zip, and Compressed Tar Archives to be harvested without writing custom plugins.
 
 # Plugin XML
 
@@ -126,9 +126,12 @@ LOCKSS system has permission to collect, preserve, and serve this Archival Unit
     <property name="value" value="http://edocs.lib.sfu.ca/lockssplugintests4/" />
    </property>
    <property name="param.2">
-    <property name="key" value="au_manifest" />
+    <property name="key" value="manifest_url" />
     <property name="value" value="http://lib-general.lib.sfu.ca/lockssomatic_tests/manifest4.htm" />
+   </property>
+   <property name="param.3">
+    <property name="key" value="permission_url" />
+    <property name="value" value="http://edocs.lib.sfu.ca/projects/Cartoons/LOCKSSPermission.htm" />
    </property>
  </property>
 ```
-The manifest at ```http://lockssomatic.example.ca/plnconfigs/pln1/manifests/au_462.htm``` lists the fully qualifed URLs to all of the zip files in the AU.
