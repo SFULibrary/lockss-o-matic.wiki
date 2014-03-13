@@ -113,7 +113,7 @@ LOCKSS system has permission to collect, preserve, and serve this Archival Unit
 </html>
 ```
 
-An AU configuration stanza using this plugin would look like:
+# Title database AU configuration stanza
 
 ```xml
 <property name="LOMContentProvider23AU462">
