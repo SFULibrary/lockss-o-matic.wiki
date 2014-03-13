@@ -23,9 +23,18 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
         <defaultOnly>false</defaultOnly>
       </org.lockss.daemon.ConfigParamDescr>
       <org.lockss.daemon.ConfigParamDescr>
-        <key>au_manifest</key>
+        <key>manifest_url</key>
         <displayName>Manifest page</displayName>
         <description>The fully qualified path to the manifest page.</description>
+        <type>3</type>
+        <size>100</size>
+        <definitional>true</definitional>
+        <defaultOnly>false</defaultOnly>
+      </org.lockss.daemon.ConfigParamDescr>
+      <org.lockss.daemon.ConfigParamDescr>
+        <key>permission_url</key>
+        <displayName>LOCKSS permission statement URL</displayName>
+        <description>URL to the LOCKSS permission statement on the server hosting the content to be harvested.</description>
         <type>3</type>
         <size>100</size>
         <definitional>true</definitional>
@@ -35,41 +44,45 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
   </entry>
   <entry>
     <string>au_name</string>
-    <string>&quot;Generic Compressed Archive %s&quot;, base_url</string>
+    <string>"LOM Generic Compressed Archive %s", base_url</string>
   </entry>
+
   <entry>
     <string>au_start_url</string>
-    <string>&quot;%s&quot;, base_url</string>
+    <list>
+      <string>"%s", manifest_url</string>
+      <string>"%s", permission_url</string>
+    </list>
+  </entry>
+
+  <entry>
+    <string>au_def_new_content_crawl</string>
+    <long>1209600000</long>
   </entry>
   <entry>
     <string>au_def_pause_time</string>
     <long>6000</long>
   </entry>
   <entry>
-    <string>au_def_new_content_crawl</string>
-    <long>1209600000</long>
-  </entry>
-  <entry>
-    <string>plugin_notes</string>
-    <string>Plugin for use with PLN managed by LOCKSS-O-Matic. Only harvests compressed archive files, e.g., .zip, .7z, .tgz, etc.</string>
-  </entry>
-  <entry>
     <string>plugin_name</string>
     <string>LOCKSS-O-Matic Generic Compressed Archive Plugin</string>
   </entry>
   <entry>
+    <string>plugin_notes</string>
+    <string>Plugin for use with PLNs managed by LOCKSS-O-Matic. Only harvests compressed archive files, e.g., .zip, .7z, and .tgz.</string>
+  </entry>
+  <entry>
     <string>plugin_identifier</string>
-    <string>info.lockssomatic.GenericCompressedArchivePlugin</string>
+    <string>info.lockssomatic.plugin.GenericCompressedArchivePlugin</string>
   </entry>
   <entry>
     <string>au_crawlrules</string>
     <list>
-      <string>1,&quot;%s&quot;, base_url</string>
-      <string>1,&quot;https?://%s/.*\.(zip|7z|tgz)&quot;, base_url</string>
-      <string>4,&quot;^https?://%s&quot;, base_url</string>
+      <string>1,"^%s.*\.(zip|7z|tgz)$", base_url</string>
     </list>
   </entry>
 </map>
+
 ```
 
 An AU configuration stanza using this plugin would look like:
