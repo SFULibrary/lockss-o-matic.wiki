@@ -1,1 +1,1 @@
-A list of pages on this wiki is available under the "Pages" tab.
+A list of pages on this wiki is available under the "[Pages]"(https://github.com/mjordan/lockss-o-matic/wiki/_pages) tab.
