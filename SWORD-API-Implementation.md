@@ -48,7 +48,11 @@ Archivematica issues a GET (with an HTTP header of 'On-Behalf-Of' with the value
 </service>
 ```
 
-If the files that are to be preserved in the PLN exceed the value of <sword:maxUploadSize>, the content provider should split them into chunks as post the URLs of each of the chunks so they can be recombined when retrieved from the PLN. The Linux ```split``` and ```cat``` commands are suitable for these tasks.
+If the files that are to be preserved in the PLN exceed the value of <sword:maxUploadSize>, the content provider should split them into chunks as post the URLs of each of the chunks so they can be recombined when retrieved from the PLN. The Linux ```split``` and ```cat``` commands are suitable for these tasks:
+
+```split -d -a3 filetosplit.zip filetosplit.zip.```
+
+```cat filetosplit.zip.* > filetosplit.zip```
 
 # Creating a Resource with an Atom Entry
 
