@@ -6,7 +6,7 @@ In the examples below, LOCKSS-O-Matic is the server, and the [Archivematica](htt
 
 The workflow used in LOCKSS-O-Matic's SWORD implementation is as follows:
 
-* Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files) when it is ready to have it stored in a PLN and exposes them on the web for harvesting by the PLN
+* Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files) when it is ready to have it stored in a PLN and exposes it on the web for harvesting by the PLN
 * Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
 * LOCKSS-O-Matic parses the list of files in the Atom document and registers them in its database.
 * LOCKSS-O-Matic edits the configuration files of all the LOCKSS boxes in the Private LOCKSS Network
