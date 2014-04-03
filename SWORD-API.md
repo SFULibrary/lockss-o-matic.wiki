@@ -2,6 +2,8 @@ LOCKSS-O-Matic provides a simple SWORD v2 server that allows external applicatio
 
 # Workflow
 
+The SWORD workflow is as follows:
+
 * Content provider packages content (typically serialized in .zip, .7z, or .tgz files)
 * Content provider keeps a local copy of the content
 * Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
