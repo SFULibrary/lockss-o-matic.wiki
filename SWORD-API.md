@@ -125,15 +125,14 @@ Sample SWORD statement serialized as an Atom feed:
       </lom:serverlist>
     </lom:content>
 
-    <!-- This and the next lom:content node describe the same file split into two parts as described
-       under 'Service Document', above). -->
+    <!-- This and the next lom:content nodes describe the same file split into two parts as described under
+       'Service Document', above). -->
     <lom:content id="http://archivematica.example.org/archival-storage/download/aip/dd3e3247-8466-4f2a-bb32-22a210cfce60.001">
       <lom:serverlist>
         <lom:server id="1" state="agreement" src="http://lockss1.example.org:8083/ServeContent?url=http://archivematicastorage.example.com/lockssomatic/dd3e3247-8466-4f2a-bb32-22a210cfce60.001" checksumType="md5" checksumValue="10A60EDC657009001825F270D1FBFC46" />
         <lom:server id="2" state="failed" src="http://lockss2.example.org:8083/ServeContent?url=http://archivematicastorage.example.com/lockssomatic/dd3e3247-8466-4f2a-bb32-22a210cfce60.001" checksumType="md5" checksumValue="10A60EDC657009001825F270D1FBFC46" />
       </lom:serverlist>
     </lom:content>
-
     <lom:content id="http://archivematica.example.org/archival-storage/download/aip/dd3e3247-8466-4f2a-bb32-22a210cfce60.002">
       <lom:serverlist>
         <lom:server id="1" state="agreement" src="http://lockss1.example.org:8083/ServeContent?url=http://archivematicastorage.example.com/lockssomatic/dd3e3247-8466-4f2a-bb32-22a210cfce602.002" checksumType="md5" checksumValue="226190d94b21d1b0c7b1a42d855e419d" />
