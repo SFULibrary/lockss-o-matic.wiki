@@ -100,7 +100,7 @@ Contains the Cont-IRI, the EM-IRI, and the State-IRI.
 
 State-IRI is defined in the deposit receipt. GET requests to the State-IRI for a resource will return an Atom feed as described below.
 
-The following state terms apply to the Allowed state term and message values, using the namespace http://lockssomatic.info/SWORD2:
+The following state terms and message values are allowed, using the namespace http://lockssomatic.info/SWORD2:
 
 Term | Message (one of)
 --- | ---
@@ -108,7 +108,7 @@ failed | Content cannot be harvested by LOCKSS.
 disagreement | LOCKSS network is not in agreement on content checksums.
 agreement | LOCKSS network agrees internally on content checksums.
 
-If the 'state' attributes of all <lom:server> elements within a <lom:content> node have a value of 'agreement', the content provider may delete from local storage the file identified by the <lom:content> element.
+These values appear in the 'state' attribute of the <lom:server> element. If the 'state' attributes of all <lom:server> elements within the same <lom:content> node have a value of 'agreement', the content provider may delete from local storage the file identified by the <lom:content> element.
 
 Sample SWORD statement serialized as an Atom feed:
 
