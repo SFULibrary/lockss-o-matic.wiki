@@ -117,7 +117,16 @@ Sample SWORD statement serialized as an Atom feed:
   <atom:entry>
     <atom:category scheme="http://purl.org/net/sword/terms/" term="http://purl.org/net/sword/terms/originalDeposit" label="Orignal Deposit"/>
 
-    <!-- This content node is for a chunk (i.e. a LOM content entry). -->
+    <!-- This lom:content node describes a single .7z file. -->
+    <lom:content id="http://archivematica.example.org/archival-storage/download/aip/dd3e3247-8466-4f2a-bb32-22a210cfce60.7z">
+      <lom:serverlist>
+        <lom:server id="1" state="agreement" src="http://lockss1.example.org:8083/ServeContent?url=http://archivematicastorage.example.com/lockssomatic/dd3e3247-8466-4f2a-bb32-22a210cfce60.7z" checksumType="md5" checksumValue="bd4a9b642562547754086de2dab26b7d" />
+        <lom:server id="2" state="failed" src="http://lockss2.example.org:8083/ServeContent?url=http://archivematicastorage.example.com/lockssomatic/dd3e3247-8466-4f2a-bb32-22a210cfce60.7z" checksumType="md5" checksumValue="bd4a9b642562547754086de2dab26b7d" />
+      </lom:serverlist>
+    </lom:content>
+
+    <!-- This and the next lom:content node describe the same file split into two parts as described
+       under 'Service Document', above). -->
     <lom:content id="http://archivematica.example.org/archival-storage/download/aip/dd3e3247-8466-4f2a-bb32-22a210cfce60.001">
       <lom:serverlist>
         <lom:server id="1" state="agreement" src="http://lockss1.example.org:8083/ServeContent?url=http://archivematicastorage.example.com/lockssomatic/dd3e3247-8466-4f2a-bb32-22a210cfce60.001" checksumType="md5" checksumValue="bd4a9b642562547754086de2dab26b7d" />
