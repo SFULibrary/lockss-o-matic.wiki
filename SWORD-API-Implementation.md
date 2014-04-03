@@ -4,7 +4,7 @@ In the examples below, LOCKSS-O-Matic is the server, and the [Archivematica](htt
 
 # Workflow overview
 
-The SWORD workflow used in this implementation is as follows:
+The workflow used in LOCKSS-O-Matic's SWORD implementation is as follows:
 
 * Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files)
 * Content provider keeps a local copy of the content
