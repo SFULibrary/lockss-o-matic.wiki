@@ -2,9 +2,9 @@ LOCKSS-O-Matic provides a simple SWORD v2 server that allows external applicatio
 
 # Workflow
 
-* Digital content is processed and packaged into packages (typically serialized in .zip, .7z, or .tgz files)
+* Content provider packages content (typically serialized in .zip, .7z, or .tgz files)
 * Content provider keeps a local copy of the content
-* Content provider POSTs the list of files (e.g., a .7z file or parts of one created with split) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
+* Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
 * LOCKSS-O-Matic parses the list of files in the Atom document and registers them in its database.
 * LOCKSS-O-Matic edits the configuration files of all the LOCKSS boxes in the Private LOCKSS Network
 * LOCKSS boxes harvest the AIP files from the Storage Service
