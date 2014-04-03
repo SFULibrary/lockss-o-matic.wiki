@@ -1,8 +1,10 @@
 LOCKSS-O-Matic provides a minimalist SWORD v2 server that allows external applications (called 'content providers') to deposit URLs pointing to content that is to be preserved in a Private LOCKSS Network.
 
+In this document, LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, this SWORD implementation applies to all content providers, not just Archivematica.
+
 # Workflow
 
-This document outlines a SWORD implementation where LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, the SWORD workflow applies to all content providers, not just Archivematica. The SWORD workflow is as follows:
+The SWORD workflow is as follows:
 
 * Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files)
 * Content provider keeps a local copy of the content
