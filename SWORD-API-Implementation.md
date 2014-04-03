@@ -4,7 +4,7 @@ LOCKSS-O-Matic provides a simple SWORD v2 server that allows external applicatio
 
 This document outlines a minimalist SWORD API where LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, the SWORD workflow applies to all content providers, not just Archivematica. The SWORD workflow is as follows:
 
-* Content provider packages content (typically compressed Zip, 7-Zip, or Zipped Tar files)
+* Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files)
 * Content provider keeps a local copy of the content
 * Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
 * LOCKSS-O-Matic parses the list of files in the Atom document and registers them in its database.
