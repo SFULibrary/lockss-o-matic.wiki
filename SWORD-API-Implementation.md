@@ -10,10 +10,10 @@ The workflow used in LOCKSS-O-Matic's SWORD implementation is as follows:
 * Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
 * LOCKSS-O-Matic parses the list of files in the Atom document and registers them in its database.
 * LOCKSS-O-Matic edits the configuration files of all the LOCKSS boxes in the Private LOCKSS Network
-* LOCKSS boxes harvest the AIP files from the content provider
-* Content provider polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached (i.e., when all boxes report 'agreement')
-* If/when the content provider wants to remove its local copy of the content, it first POSTs a metadata update to LOCKSS-O-Matic
-* LOCKSS-O-Matic then updates the configuration files in LOCKSS boxes so they will stop harvesting the content
+* LOCKSS boxes harvest the content files from the content provider
+* Content provider periodically polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached (i.e., when all boxes report 'agreement')
+* If/when the content provider wants to remove its local copy of the content, it POSTs a metadata update to LOCKSS-O-Matic
+* LOCKSS-O-Matic updates the configuration files in LOCKSS boxes so they will stop harvesting the content
 
 # Service Document
 
