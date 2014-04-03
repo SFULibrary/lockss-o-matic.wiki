@@ -100,24 +100,15 @@ Contains the Cont-IRI, the EM-IRI, and the State-IRI.
 
 State-IRI is defined in the deposit receipt. GET requests to the State-IRI for a resource will return an Atom feed as described below.
 
-These state terms apply to the Allowed state term and message values, using the namespace http://lockssomatic.info/SWORD2,  are:
+These state terms apply to the Allowed state term and message values, using the namespace http://lockssomatic.info/SWORD2, are:
 
-{| class="wikitable"
-|-
-! Term
-! Message (one of)
-|-
-| failed
-| Content cannot be harvested by LOCKSS.
-|-
-| disagreement
-| LOCKSS network is not in agreement on content checksums.
-|- 
-| agreement
-| LOCKSS network agrees internally on content checksums.
-|}
+Term | Message (one of)
+--- | ---
+failed | Content cannot be harvested by LOCKSS.
+disagreement | LOCKSS network is not in agreement on content checksums.
+agreement | LOCKSS network agrees internally on content checksums.
 
-If LOCKSS-O-Matic reports ‘agreement’, Archivematica may delete the AIP from local storage.
+If LOCKSS-O-Matic reports ‘agreement’, the content provider may delete the AIP from local storage.
 
 Sample SWORD statement serialized as an Atom feed:
 
