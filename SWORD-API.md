@@ -2,7 +2,7 @@ LOCKSS-O-Matic provides a simple SWORD v2 server that allows external applicatio
 
 # Workflow
 
-The SWORD workflow is as follows:
+This document outlines a minimalist SWORD API where LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, the SWORD workflow applies to all content providers, not just Archivematica. The SWORD workflow is as follows:
 
 * Content provider packages content (typically serialized in .zip, .7z, or .tgz files)
 * Content provider keeps a local copy of the content
@@ -13,8 +13,6 @@ The SWORD workflow is as follows:
 * Content provider polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached
 * If/when the content provider wants to remove its local copy of the content, it first POSTs a metadata update to LOCKSS-O-Matic
 * LOCKSS-O-Matic then updates the configuration files in LOCKSS boxes so they will stop harvesting the content
-
-This document outlines a minimalist SWORD API where LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, the SWORD workflow applies to all content providers, not just Archivematica.
 
 In the examples below, Archivematica is at http://archivematica.example.org and LOCKSS-O-Matic is at http://lockssomatic.example.org. The content file being managed by the SWORD deposit is an Archivematica AIP with the UUID dd3e3247-8466-4f2a-bb32-22a210cfce60. LOCKSS-O-Matic is managing a small Private LOCKSS Network containing two boxes, http://lockss1.example.org and http://lockss2.example.org.
 
