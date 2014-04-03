@@ -7,12 +7,12 @@ LOCKSS-O-Matic provides a simple SWORD v2 server that allows external applicatio
 * Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
 * LOCKSS-O-Matic parses the list of files in the Atom document and registers them in its database.
 * LOCKSS-O-Matic edits the configuration files of all the LOCKSS boxes in the Private LOCKSS Network
-* LOCKSS boxes harvest the AIP files from the Storage Service
-* Storage Service polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached
+* LOCKSS boxes harvest the AIP files from the content provider
+* Content provider polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached
 * If/when the content provider wants to remove its local copy of the content, it first POSTs a metadata update to LOCKSS-O-Matic
 * LOCKSS-O-Matic then updates the configuration files in LOCKSS boxes so they will stop harvesting the content
 
-This document outlines a minimalist SWORD API where LOCKSS-O-Matic is the server, and the Archivematica Storage Service is the client (however, the SWORD workflow applies to all content providers, not just Archivematica).
+This document outlines a minimalist SWORD API where LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client (however, the SWORD workflow applies to all content providers, not just Archivematica).
 
 In the examples below, Archivematica is at http://archivematica.example.org and LOCKSS-O-Matic is at http://lockssomatic.example.org. The content file being managed by the SWORD deposit is an Archivematica AIP with the UUID dd3e3247-8466-4f2a-bb32-22a210cfce60. LOCKSS-O-Matic is managing a small Private LOCKSS Network containing two boxes, http://lockss1.example.org and http://lockss2.example.org.
 
