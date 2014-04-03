@@ -11,7 +11,7 @@
 
 ## March - April 2014
 
-* Archivematica SWORD client
+* Archivematica SWORD client 100% (to be released in Archivematica Storage Service 0.4.0) [Code](https://github.com/artefactual/archivematica-storage-service/tree/dev/issue-5425-lockss)
 * PKP Private LOCKSS Network: OJS plugin, staging server, and SWORD client 30% [Code](https://github.com/mjordan/pkppln)
 * Manual content deposits 20% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/CoreBundle/Controller/DefaultController.php)
 * ~~Islandora client module~~ 100% [Code](https://github.com/mjordan/islandora_lockssomatic)
