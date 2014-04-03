@@ -78,7 +78,7 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
   <entry>
     <string>au_crawlrules</string>
     <list>
-      <string>1,"^%s.*\.(zip|7z|tgz)$", base_url</string>
+      <string>1,"^%s.*\.(zip|7z|tgz|\d\d\d)$", base_url</string>
     </list>
   </entry>
 </map>
