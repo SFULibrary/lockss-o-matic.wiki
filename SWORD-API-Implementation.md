@@ -1,4 +1,4 @@
-LOCKSS-O-Matic provides a minimalist SWORD v2 server that allows external applications (called 'content providers') to deposit URLs pointing to content that is to be preserved in a Private LOCKSS Network.
+LOCKSS-O-Matic provides a minimalist SWORD v2 server that allows external applications (called 'content providers') to deposit URLs pointing to content that is to be preserved in a PLN (Private LOCKSS Network).
 
 In the examples below, LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, this SWORD implementation applies to all content providers, not just Archivematica. The example Archivematica instance is at http://archivematica.example.org and LOCKSS-O-Matic is at http://lockssomatic.example.org. The content file being managed by the SWORD deposit is an Archivematica AIP with the UUID dd3e3247-8466-4f2a-bb32-22a210cfce60. LOCKSS-O-Matic is managing a small Private LOCKSS Network containing two boxes, http://lockss1.example.org and http://lockss2.example.org.
 
@@ -9,11 +9,11 @@ The workflow used in LOCKSS-O-Matic's SWORD implementation is as follows:
 * Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files) when it is ready to have it stored in a PLN and exposes it on the web for harvesting by the PLN
 * Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
 * LOCKSS-O-Matic parses the list of files in the Atom document and registers them in its database.
-* LOCKSS-O-Matic edits the configuration files of all the LOCKSS boxes in the Private LOCKSS Network
+* LOCKSS-O-Matic regenerates the configuration files of all the LOCKSS boxes in the PLN
 * LOCKSS boxes harvest the content files from the content provider
 * Content provider periodically polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached (i.e., when all boxes report 'agreement')
 * If/when the content provider wants to remove its local copy of the content, it POSTs a metadata update to LOCKSS-O-Matic
-* LOCKSS-O-Matic updates the configuration files in LOCKSS boxes so they will stop harvesting the content
+* LOCKSS-O-Matic regenerates the relevant configuration files used by the LOCKSS boxes in the PLN so they will stop harvesting the content
 
 Note that the content provider is not obliged to delete its local copy of the content. LOCKSS-O-Matic will only flag the content as 'down' (i.e., not to be reharvested by LOCKSS) if the content provider indicates it intends to delete its local copy.
 
