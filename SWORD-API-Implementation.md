@@ -48,13 +48,13 @@ Archivematica issues a GET (with an HTTP header of 'On-Behalf-Of' with the value
 </service>
 ```
 
-If the files that are to be preserved in the PLN exceed the value of <sword:maxUploadSize>, the content provider should split them into chunks as post the URLs of each of the chunks so they can be recombined when retrieved from the PLN. The Linux ```split``` and ```cat``` commands are suitable for these tasks:
+If the files that are to be preserved in the PLN exceed the value of <sword:maxUploadSize>, the content provider should split them into subfiles and post the URLs of each of the subfiles so they can be recombined when retrieved from the PLN. The Linux ```split``` and ```cat``` commands are suitable for these tasks:
 
-```split -d -a3 filetosplit.zip filetosplit.zip.```
+```split -d -a3 bigfile.zip bigfile.zip.```
 
-The ```-d -a3``` options create subfiles that have extensions following the pattern '001', '002', '003', etc. This option is useful if the subfiles are to be harvested by the Generic Compressed Archive LOCKSS plugin that ships with LOCKSS-O-Matic, and also allows easy recombining of the subfiles later:
+The ```-d -a3``` options create subfiles that have extensions following the pattern '001', '002', '003', etc. This option is useful if the subfiles are to be harvested by the [Generic Compressed Archive LOCKSS plugin](https://github.com/mjordan/lockss-o-matic/wiki/Generic-Compressed-Archive-Plugin) that ships with LOCKSS-O-Matic, and also allows easy recombining of the subfiles later:
 
-```cat filetosplit.zip.* > filetosplit.zip```
+```cat bigfile.zip.* > bigfile.zip```
 
 # Creating a Resource with an Atom Entry
 
