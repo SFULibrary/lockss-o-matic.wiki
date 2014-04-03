@@ -108,7 +108,7 @@ failed | Content cannot be harvested by LOCKSS.
 disagreement | LOCKSS network is not in agreement on content checksums.
 agreement | LOCKSS network agrees internally on content checksums.
 
-If LOCKSS-O-Matic reports 'agreement' from all boxes in the PLN, the content provider may delete the AIP from local storage.
+If the 'state' attributes of all <lom:server> elements within a <lom:content> node have a value of 'agreement', the content provider may delete from local storage the file identified by the <lom:content> element.
 
 Sample SWORD statement serialized as an Atom feed:
 
