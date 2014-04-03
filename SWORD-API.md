@@ -54,7 +54,7 @@ Archivematica issues a GET (with an HTTP header of ‘On-Behalf-Of’ with the v
 
 Archivematica issues a POST to the Col-IRI, ensuring that the <id> element in the Atom entry contains the UUID of the AIP, and that the URLs to the files to be preserved are listed in lom:content elements:
 
-<pre>
+```xml
 <entry xmlns="http://www.w3.org/2005/Atom"    
         xmlns:dcterms="http://purl.org/dc/terms/"
         xmlns:lom="http://lockssomatic.info/SWORD2">
@@ -71,7 +71,7 @@ Archivematica issues a POST to the Col-IRI, ensuring that the <id> element in th
         http://archivematica.example.org/archival-storage/download/aip/dd3e3247-8466-4f2a-bb32-22a210cfce60.002
     </lom:content>
 </entry>
-</pre>
+```
 
 LOCKSS-O-Matic responds with a 201 Created and the Location header with the entry’s Edit-IRI, and the deposit receipt.
 
