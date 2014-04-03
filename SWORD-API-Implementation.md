@@ -52,6 +52,8 @@ If the files that are to be preserved in the PLN exceed the value of <sword:maxU
 
 ```split -d -a3 filetosplit.zip filetosplit.zip.```
 
+The ```-d -a3``` options create subfiles that have extensions like 001, 002, etc. This option is useful if the subfiles are to be harvested by the Generic Compressed Archive LOCKSS plugin that ships with LOCKSS-O-Matic, are also allows easy recombining of the subfiles later:
+
 ```cat filetosplit.zip.* > filetosplit.zip```
 
 # Creating a Resource with an Atom Entry
