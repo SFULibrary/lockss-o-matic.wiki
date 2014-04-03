@@ -2,7 +2,7 @@ LOCKSS-O-Matic provides a minimalist SWORD v2 server that allows external applic
 
 In the examples below, LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, this SWORD implementation applies to all content providers, not just Archivematica. The example Archivematica instance is at http://archivematica.example.org and LOCKSS-O-Matic is at http://lockssomatic.example.org. The content file being managed by the SWORD deposit is an Archivematica AIP with the UUID dd3e3247-8466-4f2a-bb32-22a210cfce60. LOCKSS-O-Matic is managing a small Private LOCKSS Network containing two boxes, http://lockss1.example.org and http://lockss2.example.org.
 
-# Workflow overview
+# Workflow Overview
 
 The workflow used in LOCKSS-O-Matic's SWORD implementation is as follows:
 
