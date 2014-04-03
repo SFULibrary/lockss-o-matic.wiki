@@ -69,7 +69,7 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
   </entry>
   <entry>
     <string>plugin_notes</string>
-    <string>Plugin for use with PLNs managed by LOCKSS-O-Matic. Only harvests compressed archive files, e.g., .zip, .7z, and .tgz.</string>
+    <string>Plugin for use with PLNs managed by LOCKSS-O-Matic. Harvests compressed archive files, e.g., .zip, .7z, and .tgz and files with extensions .001, .002, .003, etc.</string>
   </entry>
   <entry>
     <string>plugin_identifier</string>
