@@ -1,6 +1,6 @@
 LOCKSS-O-Matic provides a minimalist SWORD v2 server that allows external applications (called 'content providers') to deposit URLs pointing to content that is to be preserved in a Private LOCKSS Network.
 
-In this document, LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, this SWORD implementation applies to all content providers, not just Archivematica.
+In this document, LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, this SWORD implementation applies to all content providers, not just Archivematica. In the examples below, Archivematica is at http://archivematica.example.org and LOCKSS-O-Matic is at http://lockssomatic.example.org. The content file being managed by the SWORD deposit is an Archivematica AIP with the UUID dd3e3247-8466-4f2a-bb32-22a210cfce60. LOCKSS-O-Matic is managing a small Private LOCKSS Network containing two boxes, http://lockss1.example.org and http://lockss2.example.org.
 
 # Workflow
 
@@ -15,8 +15,6 @@ The SWORD workflow is as follows:
 * Content provider polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached (i.e., when all boxes report 'agreement')
 * If/when the content provider wants to remove its local copy of the content, it first POSTs a metadata update to LOCKSS-O-Matic
 * LOCKSS-O-Matic then updates the configuration files in LOCKSS boxes so they will stop harvesting the content
-
-In the examples below, Archivematica is at http://archivematica.example.org and LOCKSS-O-Matic is at http://lockssomatic.example.org. The content file being managed by the SWORD deposit is an Archivematica AIP with the UUID dd3e3247-8466-4f2a-bb32-22a210cfce60. LOCKSS-O-Matic is managing a small Private LOCKSS Network containing two boxes, http://lockss1.example.org and http://lockss2.example.org.
 
 # Service Document
 
