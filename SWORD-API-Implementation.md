@@ -6,7 +6,7 @@ In the examples below, LOCKSS-O-Matic is the server, and the [Archivematica](htt
 
 The workflow used in LOCKSS-O-Matic's SWORD implementation is as follows:
 
-* Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files) when it is ready to have it stored in a PLN
+* Content provider packages content (typically compressed Zip, 7-Zip, or compressed Tar files) when it is ready to have it stored in a PLN and exposes them on the web for harvesting by the PLN
 * Content provider POSTs the list of files (e.g., a zip, .7z, or .tgz file or parts of one created with a utility like ```split```) that make up the content to LOCKSS-O-Matic. This list is in the form of an Atom document.
 * LOCKSS-O-Matic parses the list of files in the Atom document and registers them in its database.
 * LOCKSS-O-Matic edits the configuration files of all the LOCKSS boxes in the Private LOCKSS Network
@@ -14,6 +14,8 @@ The workflow used in LOCKSS-O-Matic's SWORD implementation is as follows:
 * Content provider periodically polls LOCKSS-O-Matic (GETs the State document) to determine when the content has been harvested by the LOCKSS network and when polling agreement has been reached (i.e., when all boxes report 'agreement')
 * If/when the content provider wants to remove its local copy of the content, it POSTs a metadata update to LOCKSS-O-Matic
 * LOCKSS-O-Matic updates the configuration files in LOCKSS boxes so they will stop harvesting the content
+
+Note that the content provider is not obliged to delete its local copy of the content. LOCKSS-O-Matic will only flag the content as 'down' (i.e., not to be reharvested by LOCKSS) if the content provider indicates it intends to delete its local copy.
 
 # Service Document
 
