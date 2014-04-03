@@ -1,4 +1,4 @@
-LOCKSS-O-Matic provides a simple SWORD server that allows external applications (called 'content providers') to deposit URLs pointing to content that is to be preserved in a Private LOCKSS Network.
+LOCKSS-O-Matic provides a simple SWORD v2 server that allows external applications (called 'content providers') to deposit URLs pointing to content that is to be preserved in a Private LOCKSS Network.
 
 # Workflow
 
