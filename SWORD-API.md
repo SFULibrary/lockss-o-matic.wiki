@@ -12,15 +12,13 @@ LOCKSS-O-Matic provides a simple SWORD v2 server that allows external applicatio
 * If/when the content provider wants to remove its local copy of the content, it first POSTs a metadata update to LOCKSS-O-Matic
 * LOCKSS-O-Matic then updates the configuration files in LOCKSS boxes so they will stop harvesting the content
 
-This document outlines a minimalist SWORD API where LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client (however, the SWORD workflow applies to all content providers, not just Archivematica).
+This document outlines a minimalist SWORD API where LOCKSS-O-Matic is the server, and the [Archivematica](https://www.archivematica.org) Storage Service is the client. However, the SWORD workflow applies to all content providers, not just Archivematica.
 
 In the examples below, Archivematica is at http://archivematica.example.org and LOCKSS-O-Matic is at http://lockssomatic.example.org. The content file being managed by the SWORD deposit is an Archivematica AIP with the UUID dd3e3247-8466-4f2a-bb32-22a210cfce60. LOCKSS-O-Matic is managing a small Private LOCKSS Network containing two boxes, http://lockss1.example.org and http://lockss2.example.org.
 
 # Service Document
 
-Archivematica issues a GET (with an HTTP header of ‘On-Behalf-Of’ with the value of the Archivematica instance’s content provider ID in the target LOM instance) to the SD-IRI (http://lockssomatic.example.org/api/sword/2.0/sd-iri). LOCKSS-O-Matic responds with a Service Document like:
-
-```On-Behalf-Of: 12```
+Archivematica issues a GET (with an HTTP header of 'On-Behalf-Of' with the value of the Archivematica instance’s content provider ID in the target LOM instance) to the SD-IRI (http://lockssomatic.example.org/api/sword/2.0/sd-iri). LOCKSS-O-Matic responds with a Service Document like:
 
 ```xml
 <service xmlns:dcterms="http://purl.org/dc/terms/"
@@ -100,7 +98,7 @@ Contains the Cont-IRI, the EM-IRI, and the State-IRI.
 
 State-IRI is defined in the deposit receipt. GET requests to the State-IRI for a resource will return an Atom feed as described below.
 
-These state terms apply to the Allowed state term and message values, using the namespace http://lockssomatic.info/SWORD2, are:
+The following state terms apply to the Allowed state term and message values, using the namespace http://lockssomatic.info/SWORD2:
 
 Term | Message (one of)
 --- | ---
@@ -108,7 +106,7 @@ failed | Content cannot be harvested by LOCKSS.
 disagreement | LOCKSS network is not in agreement on content checksums.
 agreement | LOCKSS network agrees internally on content checksums.
 
-If LOCKSS-O-Matic reports ‘agreement’, the content provider may delete the AIP from local storage.
+If LOCKSS-O-Matic reports 'agreement', the content provider may delete the AIP from local storage.
 
 Sample SWORD statement serialized as an Atom feed:
 
@@ -138,7 +136,7 @@ Sample SWORD statement serialized as an Atom feed:
 
 # Updating Metadata
 
-Archivematica informs LOCKSS-O-Matic that it wants to delete the local copy of a file by PUTing to the SE-IRI an Atom document containing lom:content elements with a recrawl="false" attribute for each file. LOCKSS-O-Matic responds with a 202 Accepted and updates the LOCKSS configuration files to indicate that the AU the file is in should not be reharvested. After the configuration files have been updated, LOCKSS-O-Matic will respond with a 200 OK to the same request.
+The content provider informs LOCKSS-O-Matic that it wants to delete the local copy of a file by PUTing to the SE-IRI an Atom document containing lom:content elements with a recrawl="false" attribute for each file. LOCKSS-O-Matic responds with a 202 Accepted and updates the LOCKSS configuration files to indicate that the AU the file is in should not be reharvested. After the configuration files have been updated, LOCKSS-O-Matic will respond with a 200 OK to the same request.
 
 PUT SE-IRI
 ```xml
@@ -151,11 +149,12 @@ PUT SE-IRI
 </entry>
 ```
 
-LOM can return:
+LOCKSS-O-Matic can return the following HTTP response codes:
+
 * HTTP 202 (Accepted) meaning LOM is updating the LOCKSS config files saying not to harvest this, but it is not done yet.
 * HTTP 200 (OK) meaning all config updates are complete
 * HTTP 204 (No Content) if there is no matching AIP
-* HTTP 409 (Conflict) There are files in the LOCKSS Archival Unit (AU) that do not have ‘recrawl=false’.
+* HTTP 409 (Conflict) meaning there are files in the LOCKSS Archival Unit (AU) that do not have ‘recrawl=false’.
 
 # Acknowledgements
 
