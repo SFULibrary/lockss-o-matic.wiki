@@ -22,9 +22,8 @@
 * Basic user interface
 * User/role management
 
-## August 2014
+## August - October 2014
 
 * Full user interface
 * Reporting tools, notification emails
-* LOM installation tool/wizard
 * Deployment testing
