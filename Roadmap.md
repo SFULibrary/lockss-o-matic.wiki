@@ -9,7 +9,7 @@
 * ~~PLN monitoring (e.g. for Boxes and AUs)~~ 95% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/PLNMonitorBundle/DependencyInjection/PlnMonitor.php)
 * ~~Event logging~~ 90% [Code](https://github.com/mjordan/lockss-o-matic/blob/master/src/LOCKSSOMatic/CoreBundle/DependencyInjection/LomLogger.php)
 
-## March - July 2014
+## March - August 2014
 
 * Archivematica SWORD client 100% (to be released in Archivematica Storage Service 0.4.0) [Code](https://github.com/artefactual/archivematica-storage-service/tree/dev/issue-5425-lockss)
 * PKP Private LOCKSS Network: OJS plugin, staging server, and SWORD client 90% [Code](https://github.com/mjordan/pkppln)
@@ -22,7 +22,7 @@
 * Basic user interface
 * User/role management
 
-## August - October 2014
+## September - December 2014
 
 * Full user interface
 * Reporting tools, notification emails
