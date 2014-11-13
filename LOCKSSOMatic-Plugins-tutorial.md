@@ -100,6 +100,10 @@ getDescription() and getName() are the only required methods for a plugin. It sh
 
 ### Add methods to the class
 
+The plugin will need to respond to two events, so it will need two methods.
+
+**onServiceDocument**
+
 The onServiceDocument() method is quite simple: it receives a ServiceDocumentEvent object which contains some XML, and adds an element to it:
 
 ``` php
@@ -119,4 +123,55 @@ Other plugins may have already processed the event and added their own elements 
 
 When a client requests the service document via the SWORD API, it will include a lom:plugin element for this plugin: `<lom:plugin pluginid="lomplugin.aus.title" attributes="size, title" />` The client must understand that it must provide the size and title attributes in order to use this plugin.
 
+You can test it out with `curl`:
 
+``` sh
+curl -H 'X-On-Behalf-Of: a1c999bc-c8dc-48d7-81be-36607ad7a7db' http://lom.dev/web/app_dev.php/api/sword/2.0/sd-iri
+```
+
+The string in the on-behalf-of header is a content provider's UUID from the database. You may need to create a content provider. The service document response is (for example)
+
+``` xml
+<service xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:sword="http://purl.org/net/sword/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:lom="http://lockssomatic.info/SWORD2"
+    xmlns="http://www.w3.org/2007/app">
+    <sword:version>2.0</sword:version>
+    <sword:maxUploadSize>1000</sword:maxUploadSize>
+    <lom:uploadChecksumType>md5</lom:uploadChecksumType>
+    <workspace>
+        <atom:title>Example LOM instance name</atom:title>     
+        <collection href="http://lom.dev/web/app_dev.php/api/sword/2.0/col-iri/a1c999bc-c8dc-48d7-81be-36607ad7a7db">
+            <atom:title>Test provider</atom:title>
+            <accept>application/atom+xml;type=entry</accept> 
+            <sword:mediation>true</sword:mediation>
+                            <lom:plugin pluginid="lomplugin.aus.size" attributes="size" />
+                            <lom:plugin pluginid="lomplugin.aus.title" attributes="size, title" />
+                            <lom:plugin pluginid="lomplugin.aus.type" attributes="size, mimetype" />
+                            <lom:plugin pluginid="lomplugin.aus.year" attributes="year" />
+                    </collection>        
+    </workspace>            
+</service>
+```
+
+**onDepositContent**
+
+The onDepositContent method is called once for each lom:content element in a deposit XML document. It is passed a DepositContentEvent object which contains a Deposits object, the XML for the content element, and the plugin name as specified by the deposit document.
+
+The method will perform the following actions:
+
+1. Check that the plugin name matches the plugin name in the event.
+1. Attempt to match the content title against a regular expression from settings.yml
+  1. If the title matched a regular expression, add the content to the corresponding AU
+  1. If the title didn't match any regular expression, add the content to a catchall AU.
+
+_Checking the event's plugin name_
+
+There are many plugins available for depositing content, but only one can be active for any plugin. The event object includes the active plugin name for the deposit so that plugins can check if they are active. (In the future it should be easy to have multiple plugins active for a single deposit, so that content can be deposited in multiple AUs.) 
+
+Here's a fully annotated and commented onDepositContent() method:
+
+``` php
+// coming soon.
+```
