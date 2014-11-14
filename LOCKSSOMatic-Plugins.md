@@ -1,6 +1,6 @@
 # LOCKSSOMatic Plugins
 
-LOCKSSOMatic supports some very simple plugins. They are configured defined as Symfony event listener services with a very specific structure: Each plugin is one or more PHP files and and a plugin.yml file to configure it and make it available to Symfony.
+LOCKSS-O-Matic supports very simple plugins to define what newly registered content is associated with what Archival Unit. The plugins are Symfony event listener services with a very specific structure: Each plugin is one or more PHP files and and a plugin.yml file to configure it and make it available to Symfony. LOCKSS-O-Matic plugins are not related to [LOCKSS plugins](http://plnwiki.lockss.org/wiki/index.php/Plugins/Plugin_XML_Format).
 
 LOCKSSOMaticPluginExtension is responsible for finding the plugins and loading them into Symfony. Right now it only looks in the Plugins/ directory of the PluginBundle. It finds the plugin.yml which defines the plugin as a Symfony service and loads it.
 
