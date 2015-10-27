@@ -1,11 +1,11 @@
 # Setup and Use of the PLN Title DB Import Command
 
-**Note: Importing PLN plugins is required before importing the titledb file(s).**
+** Note: Importing PLN plugins is required before importing the titledb file(s). **
 
 Upload the XML file containing the titles db to the server and execute the import command from the LOCKSSOMatic root directory:
 
 ``` 
-[15:54:35][mjoyce@carl lom]$ ./app/console lockssomatic:plntitledbimport ~/pln-import-data/alliance.xml
+$ ./app/console lockssomatic:plntitledbimport 1 titledb.xml
 ```
 
 The command make take some time, but should report it's progress:
