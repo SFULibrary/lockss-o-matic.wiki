@@ -1,1 +1,0 @@
-Content moved to https://github.com/mjordan/lockss-o-matic/wiki/Title-databases.
