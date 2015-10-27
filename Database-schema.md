@@ -1,4 +1,4 @@
-![LOCKSS-O-Matic database schema](http://www.sfu.ca/~mjoyce/lom/lom.png)
+![LOCKSS-O-Matic database schema](http://www.sfu.ca/~mjoyce/lom/lom2.png)
 
 The tables are grouped as follows:
 
