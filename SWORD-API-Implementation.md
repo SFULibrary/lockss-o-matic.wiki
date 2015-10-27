@@ -22,30 +22,31 @@ Note that the content provider is not obliged to delete its local copy of the co
 Archivematica issues a GET (with an HTTP header of 'On-Behalf-Of' with the value of the Archivematica instance’s content provider ID in the target LOM instance) to the SD-IRI (http://lockssomatic.example.org/api/sword/2.0/sd-iri). LOCKSS-O-Matic responds with a Service Document like:
 
 ```xml
-<service xmlns:dcterms="http://purl.org/dc/terms/"
-    xmlns:sword="http://purl.org/net/sword/terms/"
-    xmlns:atom="http://www.w3.org/2005/Atom"
-    xmlns:lom="http://lockssomatic.info/SWORD2"
-    xmlns="http://www.w3.org/2007/app">
-
-    <sword:version>2.0</sword:version>
-    <!-- maxUploadSize is configurable in LOCKSS-O-Matic. →
-    <!-- measured in kB, where kB = 1000*Byte -->
-    <sword:maxUploadSize>102400</sword:maxUploadSize>
-   
-    <!-- uploadChecksumType chosen from a list - suggested: md5, sha1, sha256 -->
-    <lom:uploadChecksumType>md5</lom:uploadChecksumType>
-
-    <workspace>
-        <atom:title>LOCKSS-O-Matic at Simon Fraser University</atom:title>     
-        <!-- Each LOCKSS-O-Matic content provider will have its own SWORD collection; 
-            in this case, http://archivematica.example.org  is collection 12. -->
-        <collection href="http://lockssomatic.example.org/api/sword/2.0/col-iri/12">
-            <atom:title>SFU Archivematica content provider</atom:title>
-            <accept>application/atom_xml;type=entry</accept>
-            <sword:mediation>true</sword:mediation>
-         </collection>
-    </workspace>
+<?xml version="1.0"?>
+<service xmlns:dcterms="http://purl.org/dc/terms/" 
+         xmlns:sword="http://purl.org/net/sword/" 
+         xmlns:atom="http://www.w3.org/2005/Atom" 
+         xmlns:lom="http://lockssomatic.info/SWORD2" 
+         xmlns="http://www.w3.org/2007/app">
+  <sword:version>2.0</sword:version>
+  <!-- sword:maxUploadSize is the maximum file size in content element, measured in kB (1,000 bytes). -->
+  <sword:maxUploadSize>10000</sword:maxUploadSize>
+  <lom:uploadChecksumType>SHA-1 MD5</lom:uploadChecksumType>
+  <workspace>
+    <atom:title>LOCKSSOMatic</atom:title>
+    <!-- The client creates a deposit by HTTP POSTing XML describing the deposit to this URL. -->
+    <collection href="http://example.com/api/sword/2.0/col-iri/473A1B0D-425F-417B-94CF-28C3FC04B0E2">
+      <!-- The content will find its way into an AU with this LOCKSS plugin. -->
+      <lom:pluginIdentifier id="ca.sfu.test"/>
+      <atom:title>Test provider</atom:title>
+      <accept>application/atom+xml;type=entry</accept>
+      <sword:mediation>true</sword:mediation>
+      <!-- The deposit must specify these properties for each deposit. Other properties are OK -->
+      <lom:property name="journalTitle"/>
+      <lom:property name="base_url"/>
+      <lom:property name="year"/>
+    </collection>
+  </workspace>
 </service>
 ```
 
@@ -62,20 +63,55 @@ The ```-d -a3``` options create subfiles that have extensions following the patt
 Archivematica issues a POST to the Col-IRI, ensuring that the <id> element in the Atom entry contains the UUID of the AIP, and that the URLs to the files to be preserved are listed in lom:content elements:
 
 ```xml
-<entry xmlns="http://www.w3.org/2005/Atom"    
-        xmlns:dcterms="http://purl.org/dc/terms/"
-        xmlns:lom="http://lockssomatic.info/SWORD2">
-    <title>Some AIP</title>
-    <id>urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6a</id>
-    <updated>2013-10-07T17:17:08Z</updated>
-    <author><name>Name of PREMIS agent owning AIP</name></author>
-    <summary type="text">The AIP’s dc:description if it has one. If not, use a generic summary.</summary>
-    <!-- size is measured in kB, where kB = 1000*Byte -->
-    <lom:content size="102400" checksumType="md5" checksumValue="bd4a9b642562547754086de2dab26b7d">
-        http://archivematica.example.org/archival-storage/download/aip/dd3e3247-8466-4f2a-bb32-22a210cfce60.001
+<?xml version="1.0" encoding="UTF-8"?>
+<entry xmlns="http://www.w3.org/2005/Atom" 
+             xmlns:lom="http://lockssomatic.info/SWORD2">
+    <title>Journal title goes here</title>
+    <id>urn:uuid:e59d9233-f6ad-49db-af6e-5f5c601e6f99</id>
+    <updated>2014-10-07T12:07:43-07:00</updated> <!-- ignored -->
+    <author>
+        <name>various</name> <!-- ignored -->
+    </author>
+    <summary type="text">Image samples from the internet</summary> 
+    <!-- LOM uses this, but does not pass it on to LOCKSS -->
+    <!-- @size is the file size in kB (1,000 bytes) -->
+    <lom:content size="8922" checksumType="md5" checksumValue="ed5697c06b97f95e1221f857a3c08661">
+      http://example.com/1/1995/cartoon.png
+        <!-- properties required by the LOCKSS plugin for the provider -->
+        <lom:property name="base_url" value="http://example.com"/>
+        <lom:property name="year" value="1995"/>
+        <lom:property name="journalTitle" value="Some silly journal title" />
+        
+
+        <!-- other properties passed along to LOCKSS -->
+        <lom:property name="cartoonist" value="1"/>
+        <lom:property name="attributes.publisher" value="Publishing Co." />
+        <lom:property name="issn" value="1234-1234" />
+        <lom:property name="eissn" value="1234-1234" />
     </lom:content>
-    <lom:content size="46899" checksumType="md5" checksumValue="226190d94b21d1b0c7b1a42d855e419d">
-        http://archivematica.example.org/archival-storage/download/aip/dd3e3247-8466-4f2a-bb32-22a210cfce60.002
+
+    <lom:content size="1798" checksumType="md5" checksumValue="ff9a208611f892d147ef0f213150323e">
+      http://example.com/1/1996/path/to/editorial.jpg
+        <lom:property name="base_url" value="http://example.com"/>
+        <lom:property name="year" value="1996"/>
+        <lom:property name="journalTitle" value="Some silly journal title" />
+        
+        <lom:property name="attributes.publisher" value="Publishing Co." />
+        <lom:property name="cartoonist" value="1"/>
+        <lom:property name="issn" value="1234-1234" />
+        <lom:property name="eissn" value="1234-1234" />
+    </lom:content>
+
+    <lom:content size="1923" checksumType="md5" checksumValue="5619bbabea01c0841cd99c6cf4ad3b33">
+      http://example.com/4/1995/different/path/funny.jpg
+        <lom:property name="base_url" value="http://example.com"/>
+        <lom:property name="year" value="1995"/>
+        <lom:property name="journalTitle" value="Some silly journal title" />
+        
+        <lom:property name="cartoonist" value="4"/>
+        <lom:property name="attributes.publisher" value="Publishing Co." />
+        <lom:property name="issn" value="1234-1234" />
+        <lom:property name="eissn" value="1234-1234" />
     </lom:content>
 </entry>
 ```
@@ -88,7 +124,7 @@ Contains the Cont-IRI, the EM-IRI, and the State-IRI.
 ```xml
 <entry xmlns="http://www.w3.org/2005/Atom" xmlns:sword="http://purl.org/net/sword/">
     <sword:treatment>Stored in LOCKSS via LOCKSS-o-matic</sword:treatment>
-    <content type="application/x-7z-compressed" src="http://lockssomatic.example.org/api/sword/2.0/cont-iri/12/dd3e3247-8466-4f2a-bb32-22a210cfce60" />
+    <content type="application/zip" src="http://lockssomatic.example.org/api/sword/2.0/cont-iri/12/dd3e3247-8466-4f2a-bb32-22a210cfce60" />
 
     <!-- EM-IRI. The EM-IRI and Cont-IRI can (and in LOCKSS-O-Matic, will) have the same value.-->
     <link rel="edit-media" href="http://lockssomatic.example.org/api/sword/2.0/cont-iri/12/dd3e3247-8466-4f2a-bb32-22a210cfce60" />
@@ -103,6 +139,7 @@ Contains the Cont-IRI, the EM-IRI, and the State-IRI.
       href="http://lockssomatic.example.org/api/sword/2.0/cont-IRI/12/dd3e3247-8466-4f2a-bb32-22a210cfce60/state" />
 </entry>
 ```
+
 # SWORD Statement
 
 State-IRI is defined in the deposit receipt. GET requests to the State-IRI for a resource will return an Atom feed as described below.
