@@ -19,7 +19,7 @@ Note that the content provider is not obliged to delete its local copy of the co
 
 # Service Document
 
-Archivematica issues a GET (with an HTTP header of 'On-Behalf-Of' with the value of the Archivematica instance’s content provider ID in the target LOM instance) to the SD-IRI (http://lockssomatic.example.org/api/sword/2.0/sd-iri). LOCKSS-O-Matic responds with a Service Document like:
+Archivematica issues a GET (with an HTTP header of 'On-Behalf-Of' with the value of the Archivematica instance’s content provider UUID in the target LOM instance) to the SD-IRI (http://lockssomatic.example.org/api/sword/2.0/sd-iri). LOCKSS-O-Matic responds with a Service Document like:
 
 ```xml
 <?xml version="1.0"?>
