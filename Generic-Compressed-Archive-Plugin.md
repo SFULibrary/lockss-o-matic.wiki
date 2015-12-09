@@ -76,6 +76,10 @@ LOCKSS-O-Matic will work with any LOCKSS plugin as long as it allows AU manifest
     <string>info.lockssomatic.plugin.GenericCompressedArchivePlugin</string>
   </entry>
   <entry>
+    <string>plugin_version</string>
+    <string>1</string>
+  </entry>
+  <entry>
     <string>au_crawlrules</string>
     <list>
       <string>1,"^%s.*\.(zip|7z|tgz|\d\d\d)$", base_url</string>
